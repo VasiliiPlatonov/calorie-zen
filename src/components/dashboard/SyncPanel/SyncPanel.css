@@ -1,0 +1,9 @@
+.sync-panel { max-width: 420px; margin: 40px auto; padding: 24px; background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,.06); }
+.sync-panel__header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 20px; color: #0369a1; }
+.badge { padding: 6px 12px; border-radius: 20px; font-size: 14px; font-weight: 600; text-transform: uppercase; }
+.badge.focus { background: #e0f2fe; color: #0369a1; }
+.badge.break { background: #fef3c7; color: #b45309; }
+.sync-panel__controls { display: flex; gap: 12px; margin-bottom: 16px; }
+.sync-button { flex: 1; padding: 12px; font-size: 16px; font-weight: 500; border: 0; border-radius: 8px; cursor: pointer; background: #2563eb; color: white; }
+.sync-button--alt { background: #64748b; }
+.sync-button--back { width: 100%; background: transparent; border: 1px solid #cbd5e1; color: #43536a; }

@@ -1,0 +1,14 @@
+@font-face {
+  font-family: 'Roboto Condensed';
+  src: url(../../../fonts/RobotoCondensed.ttf) format('truetype');
+  font-display: swap;
+}
+.header-title {
+  text-align: center;
+  color: #fff;
+  font-size: 40px;
+  font-family: 'Roboto Condensed', sans-serif;
+  max-width: 220px;
+  margin: 30px auto 58px;
+  text-transform: uppercase;
+}
